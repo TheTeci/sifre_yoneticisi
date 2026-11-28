@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+
+# Kişisel veriler: şifre veritabanı ve eski sürümün anahtar dosyaları asla repoya girmemeli
+*.db
+*.key
+master.hash
